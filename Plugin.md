@@ -32,7 +32,7 @@ Plugin.zip
 
 # API
 
-- [Latest API](../Plugin-API-v1)
+- [Latest API](Plugin-API-v1)
 
 ## Versions
-- [v1 API](../Plugin-API-v1)
+- [v1 API](Plugin-API-v1)
