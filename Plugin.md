@@ -25,6 +25,7 @@ Plugin.zip
 - `author`: Author of the plugin.
 - `versionCode`: Integer value. Version code of the plugin. A plugin is overrided by same id of plugin that version code is higher.
 - `manifestVersion`: Integer value. It indicate which API plugin use.
+
 **Optional Field**
 - `description`: Description of the plugin.
 - `version`: String value like 0.1.0
