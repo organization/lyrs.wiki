@@ -31,7 +31,8 @@ Plugin.zip
 - `version`: String value like 0.1.0
 
 # API
-- [Latest API](plugin-v1.md)
+
+- [Latest API](../Plugin-API-v1)
 
 ## Versions
-- [v1 API](plugin-v1.md)
+- [v1 API](../Plugin-API-v1)
