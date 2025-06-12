@@ -1,5 +1,5 @@
 # Plugin
-Alspotron plugin is a zip file. it must include `manifest.json` that shows informations if the plugin.
+Lyrs plugin is a zip file. it must include `manifest.json` that shows informations if the plugin.
 
 
 ```
