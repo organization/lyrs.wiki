@@ -19,13 +19,13 @@
 
 **Optional Fields**
 - `css`: css path array. it indicates paths where css file is.
-- `main`: js path string. it indicates path where alspotron load plugin js file from.
+- `main`: js path string. it indicates path where lyrs load plugin js file from.
 
 # CSS
 - TODO
 
 # JavaScript
-alspotron plugin uses a CommonJS System.
+lyrs plugin uses a CommonJS System.
 plugin's default export must be function.
 ```js
 module.export = (context) => {
@@ -62,7 +62,7 @@ interface PluginContext {
 ```
 
 ### `Context.on`
-`Context.on` is subscribe alspotron's events.
+`Context.on` is subscribe lyrs's events.
 
 All available events and parameter types are listed below.
 ```ts
